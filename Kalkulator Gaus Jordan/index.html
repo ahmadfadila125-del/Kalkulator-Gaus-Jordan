@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Gauss-Jordan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kalkulator Gauss-Jordan</h1>
+        <p>Aplikasi Penyelesaian Sistem Persamaan Linear</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Input Sistem Persamaan Linear</h2>
+            <p>Pilih jumlah variabel, kemudian masukkan koefisien dan konstanta.</p>
+
+            <label for="jumlah">Jumlah Variabel:</label>
+            <select id="jumlah" onchange="buatMatriks()">
+                <option value="2">2 Variabel</option>
+                <option value="3" selected>3 Variabel</option>
+                <option value="4">4 Variabel</option>
+                <option value="5">5 Variabel</option>
+                <option value="6">6 Variabel</option>
+            </select>
+
+            <div id="matriks-input"></div>
+
+            <div class="tombol">
+                <button onclick="hitungGaussJordan()">
+                    Hitung Gauss-Jordan
+                </button>
+                <button class="reset" onclick="resetForm()">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <section id="hasil" class="card hasil" hidden>
+            <h2>Hasil Perhitungan</h2>
+            <div id="hasil-akhir"></div>
+
+            <h3>Langkah-Langkah Penyelesaian</h3>
+            <div id="langkah"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Website Kalkulator SPL Metode Gauss-Jordan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
